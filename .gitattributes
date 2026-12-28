@@ -1,0 +1,7 @@
+* text=auto
+
+# O cmd do Windows se perde com quebras de linha que não sejam as dele.
+*.bat -text
+
+*.ico binary
+*.png binary

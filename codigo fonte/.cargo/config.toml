@@ -1,0 +1,3 @@
+# O que o cargo gera fica em compilacao/target, fora do código fonte.
+[build]
+target-dir = "../compilacao/target"

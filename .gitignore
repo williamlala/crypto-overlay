@@ -1,0 +1,12 @@
+# Saída da compilação
+target/
+*.exe
+*.pdb
+
+# Configuração e imagens de teste
+config.ini
+erro.log
+fotos/
+
+# Primeira versão, em AutoHotkey: fica só no seu computador
+ahk-antigo/
